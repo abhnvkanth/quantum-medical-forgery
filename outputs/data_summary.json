@@ -1,0 +1,29 @@
+{
+  "clean_scans_used": 1200,
+  "total_images_generated": 2400,
+  "skipped_duplicates": 187,
+  "skipped_unreadable": 0,
+  "image_size": 256,
+  "jpeg_quality": 92,
+  "seed": 42,
+  "splits": {
+    "train": {
+      "authentic": 840,
+      "forged": 840
+    },
+    "val": {
+      "authentic": 180,
+      "forged": 180
+    },
+    "test": {
+      "authentic": 180,
+      "forged": 180
+    }
+  },
+  "forgery_type_counts": {
+    "copy_move": 400,
+    "splice": 400,
+    "removal": 400
+  },
+  "leak_overlap_count": 0
+}
